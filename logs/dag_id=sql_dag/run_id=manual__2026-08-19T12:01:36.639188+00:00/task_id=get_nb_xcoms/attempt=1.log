@@ -1,0 +1,10 @@
+{"timestamp":"2026-08-19T12:01:37.871702","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-08-19T12:01:37.872462","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sql.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-08-19T12:01:37.994334","level":"info","event":"Executing: SELECT COUNT(*) FROM xcom","logger":"airflow.task.operators.my_sdk.decorators.sql._SQLDecoratedOperator"}
+{"timestamp":"2026-08-19T12:01:37.996285","level":"info","event":"Secrets backends loaded for worker","count":1,"backend_classes":["EnvironmentVariablesBackend"],"logger":"supervisor"}
+{"timestamp":"2026-08-19T12:01:38.019710","level":"info","event":"Connection Retrieved 'postgre'","logger":"airflow.hooks.base"}
+{"timestamp":"2026-08-19T12:01:38.022436","level":"info","event":"Secrets backends loaded for worker","count":1,"backend_classes":["EnvironmentVariablesBackend"],"logger":"supervisor"}
+{"timestamp":"2026-08-19T12:01:38.028054","level":"info","event":"Connection Retrieved 'postgre'","logger":"airflow.hooks.base"}
+{"timestamp":"2026-08-19T12:01:38.036484","level":"info","event":"Running statement: SELECT COUNT(*) FROM xcom, parameters: None","logger":"airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook"}
+{"timestamp":"2026-08-19T12:01:38.038155","level":"info","event":"Rows affected: 1","logger":"airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook"}
+{"timestamp":"2026-08-19T12:01:38.038569","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('01a019e5-f7a3-7498-b501-66c600fb89ca'), task_id='get_nb_xcoms', dag_id='sql_dag', run_id='manual__2026-08-19T12:01:36.639188+00:00', try_number=1, map_index=-1, hostname='4d313b158b58', context_carrier=None, task=<Task(_SQLDecoratedOperator): get_nb_xcoms>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=0, start_date=datetime.datetime(2026, 8, 19, 12, 1, 37, 791150, tzinfo=TzInfo(UTC)), end_date=None, is_mapped=False)","logger":"task"}
